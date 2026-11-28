@@ -1,0 +1,227 @@
+{
+  "main": {
+    "id": "cece5e106a1264dd",
+    "type": "split",
+    "children": [
+      {
+        "id": "d49dab0de0fcf2ad",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8931014792813378",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "لغة Rust/النوع المنطقي (Boolean).md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "النوع المنطقي (Boolean)"
+            }
+          },
+          {
+            "id": "41043329a5b4b79b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "الأنواع المركبة (Compound Types).md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "الأنواع المركبة (Compound Types)"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7a13529c11281873",
+    "type": "split",
+    "children": [
+      {
+        "id": "c4cdc259b2d22fcf",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f936048243f7c748",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "مستكشف الملفات"
+            }
+          },
+          {
+            "id": "3c123abde37070ca",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "البحث"
+            }
+          },
+          {
+            "id": "4898d98b05f5485e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "الإشارات المرجعية"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "9b5c1aff8c144966",
+    "type": "split",
+    "children": [
+      {
+        "id": "96d7e70469e4b2a7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e0e4d0f56a9077cc",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "الأنواع المركبة (Compound Types).md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "الروابط الخلفية"
+            }
+          },
+          {
+            "id": "6e6e44c9f0499edb",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "الأنواع المركبة (Compound Types).md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "روابط صادرة"
+            }
+          },
+          {
+            "id": "3fc81fe9f51490dc",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "وسوم"
+            }
+          },
+          {
+            "id": "4dd029eb138ff3f2",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "جميع الخصائص"
+            }
+          },
+          {
+            "id": "764595ccd293adab",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "الأنواع المركبة (Compound Types).md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "المخطط التفصيلي"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:إفتح الانتقال السريع": false,
+      "graph:إفتح العرض البياني": false,
+      "canvas:إنشاء لوحة بصرية جديدة": false,
+      "daily-notes:إفتح ملاحظة اليوم": false,
+      "templates:أدرج قالب": false,
+      "command-palette:إفتح لوحة الأوامر": false,
+      "bases:إنشاء قاعدة جديدة": false
+    }
+  },
+  "active": "41043329a5b4b79b",
+  "lastOpenFiles": [
+    "لغة Rust/النوع المنطقي (Boolean).md",
+    "الأنواع المركبة (Compound Types).md",
+    "الشبكات والانترنت/1.3 الحزم (Packets).md",
+    "لغة Rust/العمليات الرقمية.md",
+    "لغة Rust",
+    "الشبكات والانترنت/الروابط المشتركة والروابط الشبكية والفرق بينهم.md",
+    "اشياء للبحث عنها.md",
+    "الشبكات والانترنت/ما هي الحزم (Packets).md",
+    "الشبكات والانترنت/ما هي الحزم (Packets) طلب.md",
+    "RES/1 IMG.png",
+    "RES/image1.png",
+    "RES",
+    "image1.png.png",
+    "بدون عنوان 2.base",
+    "بدون عنوان 1.base",
+    "بدون عنوان.base",
+    "الشبكات والانترنت",
+    "مرحبًا.md"
+  ]
+}
