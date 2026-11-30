@@ -56,3 +56,5 @@ note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
   
 
 يُعد هذا مثالاً على مبادئ memory safety في Rust أثناء العمل. في العديد من low-level languages، لا يتم إجراء هذا النوع من الفحص، وعندما تزوّد البرنامج بـ index غير صحيح، يمكن الوصول إلى memory غير صالحة. يحميك Rust من هذا النوع من الأخطاء عبر الخروج الفوري بدلاً من السماح بالوصول إلى الـ memory والاستمرار. يناقش Chapter 9 المزيد حول error handling في Rust وكيف يمكنك كتابة code قابل للقراءة وآمن لا يسبب panic ولا يسمح بالوصول غير الصالح إلى الـ memory.
+
+#لغة_rust

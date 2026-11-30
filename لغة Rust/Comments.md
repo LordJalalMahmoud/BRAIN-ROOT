@@ -38,3 +38,5 @@ fn main() {
 ```
 
 تمتلك Rust أيضاً نوعاً آخر من الـ comments، وهو documentation comments، والذي سنناقشه في قسم "Publishing a Crate to Crates.io" من الفصل 14.
+
+#لغة_rust

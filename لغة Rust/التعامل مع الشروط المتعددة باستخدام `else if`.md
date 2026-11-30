@@ -31,3 +31,5 @@ number is divisible by 3
 عند تنفيذ هذا البرنامج، فإنه يتحقق من كل `if` expression بالترتيب، وينفذ أول `body` يُقيّم فيه الشرط إلى `true`. لاحظ أنه على الرغم من أن 6 يقبل القسمة على 2، إلا أننا لا نرى الـ `output` `number is divisible by 2`، ولا نرى النص `number is not divisible by 4, 3, or 2` من الـ `else` block. وذلك لأن Rust ينفذ فقط الـ `block` الخاص بأول شرط `true`، وبمجرد أن يجد واحداً، فإنه لا يتحقق حتى من البقية.
 
 قد يؤدي استخدام الكثير من `else if` expressions إلى إحداث فوضى في الـ `code` الخاص بك، لذا إذا كان لديك أكثر من واحد، فقد ترغب في إجراء `refactor` للـ `code` الخاص بك. يصف الفصل 6 `branching construct` قوي في Rust يُدعى `match` لهذه الحالات.
+
+#لغة_rust

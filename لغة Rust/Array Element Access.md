@@ -18,3 +18,5 @@ fn main() {
 ```
 
 في هذا المثال، الـ variable الذي يحمل اسم first سيحصل على الـ value رقم 1 لأن تلك هي الـ value الموجودة عند الـ index رقم [0] في الـ array. والـ variable الذي يحمل اسم second سيحصل على الـ value رقم 2 من الـ index رقم [1] في الـ array.
+
+#لغة_rust

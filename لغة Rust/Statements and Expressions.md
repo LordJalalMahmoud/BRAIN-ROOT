@@ -109,3 +109,5 @@ Rust
 ```
 
 هو block يُقيَّم في هذه الحالة إلى `4`، وتُربط هذه القيمة بـ `y` كجزء من `let` statement. لاحظ السطر `x + 1` من دون semicolon في نهايته، وهو ما يختلف عن معظم الأسطر التي رأيتها حتى الآن؛ لأن expressions لا تتضمن semicolons في نهايتها، وإذا أضفت semicolon إلى نهاية expression فإنك تحوّله إلى statement وعندها لن يُرجع قيمة. ضع هذا الأمر في ذهنك وأنت تستكشف return values الخاصة بـ functions وexpressions في الجزء التالي.
+
+#لغة_rust

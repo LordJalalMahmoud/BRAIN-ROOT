@@ -97,3 +97,5 @@ fn main() {
 ```
 
 سيؤدي تشغيل هذا الـ `code` إلى طباعة `number was something other than zero`.
+
+#لغة_rust

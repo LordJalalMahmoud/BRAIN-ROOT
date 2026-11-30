@@ -117,3 +117,5 @@ error: could not compile `functions` (bin "functions") due to 1 previous error
 ```
 
 تكشف رسالة الخطأ الرئيسية `mismatched types` عن جوهر المشكلة في هذا الكود؛ فتعريف `plus_one` function ينص على أنها ستُرجع `i32`، ولكن statements لا تُقيَّم إلى قيمة، وهو ما يُعبَّر عنه بـ `()` الذي يُسمّى unit type. ولذلك لا يتم إرجاع أي شيء، مما يتعارض مع تعريف function ويؤدي إلى حدوث error. وفي هذه المخرجات، يقدّم Rust رسالة قد تساعد في معالجة هذه المشكلة، حيث يقترح إزالة semicolon مما سيصلح هذا error.
+
+#لغة_rust
