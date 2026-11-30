@@ -8,17 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "c6f050b971b5720a",
+            "id": "5f794aaacea0493c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "لغة Rust/التعامل مع الشروط المتعددة باستخدام `else if`.md",
+                "file": "مقدمة في العلوم البيئية/النصوص/ما هو Environmental Science؟.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "التعامل مع الشروط المتعددة باستخدام `else if`"
+              "title": "ما هو Environmental Science؟"
             }
           },
           {
@@ -36,21 +36,7 @@
             }
           },
           {
-            "id": "93e4feeaa2bfc5bc",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "الشبكات والانترنت/النصوص/1.5.1 Traffic Engineering.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "1.5.1 Traffic Engineering"
-            }
-          },
-          {
-            "id": "5f794aaacea0493c",
+            "id": "87da635076358dee",
             "type": "leaf",
             "state": {
               "type": "graph",
@@ -58,9 +44,37 @@
               "icon": "lucide-git-fork",
               "title": "العرض البياني"
             }
+          },
+          {
+            "id": "649ef9808f88ec24",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Computer Hardware/Advanced Technology Extended.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Advanced Technology Extended"
+            }
+          },
+          {
+            "id": "1ed05c481c458902",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "الشبكات والانترنت/النصوص/1.9 LANs و Ethernet.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1.9 LANs و Ethernet"
+            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -138,7 +152,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Functions with Return Values.md",
+                "file": "الشبكات والانترنت/النصوص/1.9 LANs و Ethernet.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -157,9 +171,9 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "الأنواع المركبة (Compound Types).md",
+                "file": "الشبكات والانترنت/النصوص/1.9 LANs و Ethernet.md",
                 "linksCollapsed": false,
-                "unlinkedCollapsed": true
+                "unlinkedCollapsed": false
               },
               "icon": "links-going-out",
               "title": "روابط صادرة"
@@ -200,7 +214,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "الأنواع المركبة (Compound Types).md",
+                "file": "الشبكات والانترنت/النصوص/1.9 LANs و Ethernet.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -213,7 +227,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
+    "width": 200,
     "collapsed": true
   },
   "left-ribbon": {
@@ -227,13 +241,26 @@
       "bases:إنشاء قاعدة جديدة": false
     }
   },
-  "active": "5f794aaacea0493c",
+  "active": "1ed05c481c458902",
   "lastOpenFiles": [
-    "اشياء للبحث عنها.md",
+    "الشبكات والانترنت/النصوص/1.9 LANs و Ethernet.md",
+    "الشبكات والانترنت/النصوص/1.5 Topology.md",
+    "مقدمة في العلوم البيئية/النصوص/ما هو Environmental Science؟.md",
+    "الشبكات والانترنت/الدروس/الدرس 1.5.1 Traffic Engineering.md",
+    "Computer Hardware/Advanced Technology Extended.md",
+    "Computer Hardware/الـ Form Factors الخاصة بـ System Board.md",
+    "Computer Hardware/التعرف على مكونات الـ Motherboards.md",
+    "لغة Rust/استخدام `if` في `let` Statement.md",
+    "لغة Rust/التعامل مع الشروط المتعددة باستخدام `else if`.md",
+    "مقدمة في العلوم البيئية/النصوص/النصوص.md",
+    "مقدمة في العلوم البيئية/النصوص",
     "العقل المدبر.md",
+    "اشياء للبحث عنها.md",
+    "مقدمة في العلوم البيئية/مقدمة في العلوم البيئية.md",
+    "مقدمة في العلوم البيئية",
+    "الشبكات والانترنت/النصوص/1.5.1 Traffic Engineering.md",
     "لغة Rust/النوع المنطقي (Boolean).md",
     "لغة Rust/العمليات الرقمية.md",
-    "لغة Rust/التعامل مع الشروط المتعددة باستخدام `else if`.md",
     "لغة Rust/الأنواع المركبة (Compound Types).md",
     "لغة Rust/ال Array.md",
     "لغة Rust/Statements and Expressions.md",
@@ -244,17 +271,6 @@
     "لغة Rust/Control Flow.md",
     "لغة Rust/Comments.md",
     "لغة Rust/Array Element Access.md",
-    "الشبكات والانترنت/النصوص/ما هي الحزم (Packets) طلب.md",
-    "الشبكات والانترنت/النصوص/ما هي الحزم (Packets).md",
-    "الشبكات والانترنت/النصوص/النصوص.md",
-    "الشبكات والانترنت/النصوص/الروابط المشتركة والروابط الشبكية والفرق بينهم.md",
-    "الشبكات والانترنت/النصوص/1.5.1 Traffic Engineering.md",
-    "الشبكات والانترنت/النصوص/1.5 Topology.md",
-    "الشبكات والانترنت/النصوص/1.4 إعادة توجيه مخططات البيانات (Datagram Forwarding).md",
-    "الشبكات والانترنت/النصوص/1.3 الحزم (Packets).md",
-    "الشبكات والانترنت/الدروس/الدرس 1.5 Topology.md",
-    "الشبكات والانترنت/الدروس/الدرس 1.4 - إعادة توجيه مخططات البيانات (Datagram Forwarding).md",
-    "الشبكات والانترنت/الدروس/الدروس.md",
     "commit",
     "RES/5 IMG.png",
     "RES/4 IMG.png",
@@ -269,8 +285,6 @@
     "RES",
     "image1.png.png",
     "بدون عنوان 2.base",
-    "بدون عنوان 1.base",
-    "بدون عنوان.base",
-    "الشبكات والانترنت"
+    "بدون عنوان 1.base"
   ]
 }

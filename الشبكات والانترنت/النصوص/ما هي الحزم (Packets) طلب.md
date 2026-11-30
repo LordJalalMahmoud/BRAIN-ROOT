@@ -5,4 +5,4 @@
 1. Datagram forwarding (وليه الهيدر بتاعه فيه الـ destination address).
 2. Virtual-circuit forwarding (وليه الهيدر بتاعه فيه connection identifier).
 3. Circuit-switched networks (زي شبكات التليفون الأرضي زمان وإيه عيوبها مقارنة بالـ packet-based)."
-[[النصوص]]
+[[الشبكات والانترنت/النصوص/النصوص]]
