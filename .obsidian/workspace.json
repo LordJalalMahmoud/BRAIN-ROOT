@@ -36,16 +36,6 @@
             }
           },
           {
-            "id": "87da635076358dee",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "العرض البياني"
-            }
-          },
-          {
             "id": "649ef9808f88ec24",
             "type": "leaf",
             "state": {
@@ -65,16 +55,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "الشبكات والانترنت/النصوص/1.9 LANs و Ethernet.md",
+                "file": "الشبكات والانترنت/الدروس/الدرس 1.9 LANs و Ethernet.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1.9 LANs و Ethernet"
+              "title": "الدرس 1.9 LANs و Ethernet"
+            }
+          },
+          {
+            "id": "c6b28de51cc57752",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "العرض البياني"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -152,7 +152,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "الشبكات والانترنت/النصوص/1.9 LANs و Ethernet.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -171,7 +170,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "الشبكات والانترنت/النصوص/1.9 LANs و Ethernet.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": false
               },
@@ -214,7 +212,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "الشبكات والانترنت/النصوص/1.9 LANs و Ethernet.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -243,11 +240,13 @@
   },
   "active": "1ed05c481c458902",
   "lastOpenFiles": [
+    "الشبكات والانترنت/الدروس/الدرس 1.9 LANs و Ethernet.md",
+    "Computer Hardware/Advanced Technology Extended.md",
     "الشبكات والانترنت/النصوص/1.9 LANs و Ethernet.md",
+    "الشبكات والانترنت/الدروس/الدروس.md",
     "الشبكات والانترنت/النصوص/1.5 Topology.md",
     "مقدمة في العلوم البيئية/النصوص/ما هو Environmental Science؟.md",
     "الشبكات والانترنت/الدروس/الدرس 1.5.1 Traffic Engineering.md",
-    "Computer Hardware/Advanced Technology Extended.md",
     "Computer Hardware/الـ Form Factors الخاصة بـ System Board.md",
     "Computer Hardware/التعرف على مكونات الـ Motherboards.md",
     "لغة Rust/استخدام `if` في `let` Statement.md",
@@ -269,8 +268,6 @@
     "لغة Rust/Functions with Return Values.md",
     "لغة Rust/Functions.md",
     "لغة Rust/Control Flow.md",
-    "لغة Rust/Comments.md",
-    "لغة Rust/Array Element Access.md",
     "commit",
     "RES/5 IMG.png",
     "RES/4 IMG.png",
