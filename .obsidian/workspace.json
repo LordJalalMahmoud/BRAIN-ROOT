@@ -65,16 +65,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "بدون عنوان.md",
-                "mode": "source",
+                "file": "لغة Rust/التكرار باستخدام الـ Loops.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "بدون عنوان"
+              "title": "التكرار باستخدام الـ Loops"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -136,7 +136,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "9b5c1aff8c144966",
@@ -238,9 +239,9 @@
       "bases:إنشاء قاعدة جديدة": false
     }
   },
-  "active": "1b6bd83119856e86",
+  "active": "c6b28de51cc57752",
   "lastOpenFiles": [
-    "بدون عنوان.md",
+    "لغة Rust/التكرار باستخدام الـ Loops.md",
     "Computer Hardware/Advanced Technology Extended.md",
     "الشبكات والانترنت/الدروس/الدرس 1.9 LANs و Ethernet.md",
     "Computer Hardware/الـ Form Factors الخاصة بـ System Board.md",
