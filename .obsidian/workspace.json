@@ -8,34 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "5f794aaacea0493c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "مقدمة في العلوم البيئية/النصوص/ما هو Environmental Science؟.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "ما هو Environmental Science؟"
-            }
-          },
-          {
-            "id": "1822fb0b4847bb68",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Computer Hardware/الـ Form Factors الخاصة بـ System Board.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "الـ Form Factors الخاصة بـ System Board"
-            }
-          },
-          {
             "id": "649ef9808f88ec24",
             "type": "leaf",
             "state": {
@@ -56,7 +28,7 @@
               "type": "markdown",
               "state": {
                 "file": "الشبكات والانترنت/الدروس/الدرس 1.9 LANs و Ethernet.md",
-                "mode": "preview",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
@@ -72,9 +44,37 @@
               "icon": "lucide-git-fork",
               "title": "العرض البياني"
             }
+          },
+          {
+            "id": "2258916f6a19a993",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "مقدمة في العلوم البيئية/الدروس/الدرس لماذا ندرس الـ Environmental Science؟.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "الدرس لماذا ندرس الـ Environmental Science؟"
+            }
+          },
+          {
+            "id": "1b6bd83119856e86",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "بدون عنوان.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "بدون عنوان"
+            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -238,36 +238,37 @@
       "bases:إنشاء قاعدة جديدة": false
     }
   },
-  "active": "1ed05c481c458902",
+  "active": "1b6bd83119856e86",
   "lastOpenFiles": [
-    "الشبكات والانترنت/النصوص/1.9 LANs و Ethernet.md",
-    "الشبكات والانترنت/الدروس/الدرس 1.9 LANs و Ethernet.md",
+    "بدون عنوان.md",
     "Computer Hardware/Advanced Technology Extended.md",
-    "الشبكات والانترنت/الدروس/الدروس.md",
-    "الشبكات والانترنت/النصوص/1.5 Topology.md",
-    "مقدمة في العلوم البيئية/النصوص/ما هو Environmental Science؟.md",
-    "الشبكات والانترنت/الدروس/الدرس 1.5.1 Traffic Engineering.md",
+    "الشبكات والانترنت/الدروس/الدرس 1.9 LANs و Ethernet.md",
     "Computer Hardware/الـ Form Factors الخاصة بـ System Board.md",
+    "مقدمة في العلوم البيئية/الدروس/الدرس لماذا ندرس الـ Environmental Science؟.md",
+    "مقدمة في العلوم البيئية/النصوص/لماذا ندرس الـ Environmental Science؟.md",
+    "مقدمة في العلوم البيئية/النصوص/النصوص.md",
+    "مقدمة في العلوم البيئية/الدروس/الدرس.md",
+    "مقدمة في العلوم البيئية/الدروس",
+    "العقل المدبر.md",
+    "مقدمة في العلوم البيئية/النصوص/ما هو Environmental Science؟.md",
+    "الشبكات والانترنت/النصوص/ما هي الحزم (Packets) طلب.md",
+    "الشبكات والانترنت/النصوص/ما هي الحزم (Packets).md",
+    "الشبكات والانترنت/النصوص/النصوص.md",
+    "الشبكات والانترنت/النصوص/الروابط المشتركة والروابط الشبكية والفرق بينهم.md",
+    "الشبكات والانترنت/النصوص/1.9 LANs و Ethernet.md",
+    "الشبكات والانترنت/النصوص/1.5.1 Traffic Engineering.md",
+    "الشبكات والانترنت/النصوص/1.5 Topology.md",
+    "الشبكات والانترنت/النصوص/1.4 إعادة توجيه مخططات البيانات (Datagram Forwarding).md",
+    "الشبكات والانترنت/النصوص/1.3 الحزم (Packets).md",
+    "الشبكات والانترنت/الدروس/الدروس.md",
+    "الشبكات والانترنت/الدروس/الدرس 1.5.1 Traffic Engineering.md",
+    "الشبكات والانترنت/الدروس/الدرس 1.5 Topology.md",
+    "الشبكات والانترنت/الدروس/الدرس 1.4 - إعادة توجيه مخططات البيانات (Datagram Forwarding).md",
     "Computer Hardware/التعرف على مكونات الـ Motherboards.md",
     "لغة Rust/استخدام `if` في `let` Statement.md",
     "لغة Rust/التعامل مع الشروط المتعددة باستخدام `else if`.md",
-    "مقدمة في العلوم البيئية/النصوص/النصوص.md",
     "مقدمة في العلوم البيئية/النصوص",
-    "العقل المدبر.md",
-    "اشياء للبحث عنها.md",
-    "مقدمة في العلوم البيئية/مقدمة في العلوم البيئية.md",
     "مقدمة في العلوم البيئية",
-    "الشبكات والانترنت/النصوص/1.5.1 Traffic Engineering.md",
-    "لغة Rust/النوع المنطقي (Boolean).md",
-    "لغة Rust/العمليات الرقمية.md",
-    "لغة Rust/الأنواع المركبة (Compound Types).md",
-    "لغة Rust/ال Array.md",
-    "لغة Rust/Statements and Expressions.md",
-    "لغة Rust/Parameters.md",
-    "لغة Rust/Invalid Array Element Access.md",
-    "لغة Rust/Functions with Return Values.md",
-    "لغة Rust/Functions.md",
-    "لغة Rust/Control Flow.md",
     "commit",
     "RES/5 IMG.png",
     "RES/4 IMG.png",
@@ -281,7 +282,6 @@
     "RES/image1.png",
     "RES",
     "image1.png.png",
-    "بدون عنوان 2.base",
-    "بدون عنوان 1.base"
+    "بدون عنوان 2.base"
   ]
 }
