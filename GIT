@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+
+git status
+git add .
+git commit -m "commit"
+git push origin main
+git status

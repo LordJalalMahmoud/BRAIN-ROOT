@@ -73,7 +73,8 @@
               "title": "الدرس 5.5.1   ATM Segmentation and Reassembly"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -238,8 +239,9 @@
       "bases:إنشاء قاعدة جديدة": false
     }
   },
-  "active": "c6b28de51cc57752",
+  "active": "45d70d2c1ee2d40a",
   "lastOpenFiles": [
+    "GIT",
     "الدرس 5.5.1   ATM Segmentation and Reassembly.md",
     "مقدمة في العلوم البيئية/الدروس/الدرس - طبيعة العلم.md",
     "الشبكات والانترنت/النصوص/5.5.1   ATM Segmentation and Reassembly.md",
@@ -268,7 +270,6 @@
     "الشبكات والانترنت/النصوص/الروابط المشتركة والروابط الشبكية والفرق بينهم.md",
     "الشبكات والانترنت/النصوص/1.9 LANs و Ethernet.md",
     "الشبكات والانترنت/النصوص/1.5.1 Traffic Engineering.md",
-    "الشبكات والانترنت/النصوص/1.5 Topology.md",
     "مقدمة في العلوم البيئية/النصوص",
     "مقدمة في العلوم البيئية",
     "commit",
