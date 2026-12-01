@@ -72,6 +72,20 @@
               "icon": "lucide-file",
               "title": "الدرس 5.5 Asynchronous Transfer Mode -> ATM"
             }
+          },
+          {
+            "id": "45d70d2c1ee2d40a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "الدرس - طبيعة العلم.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "الدرس - طبيعة العلم"
+            }
           }
         ]
       }
@@ -240,12 +254,15 @@
   },
   "active": "c6b28de51cc57752",
   "lastOpenFiles": [
-    "الدرس 5.5 Asynchronous Transfer Mode -> ATM.md",
-    "الشبكات والانترنت/النصوص/5.5 Asynchronous Transfer Mode -> ATM.md",
-    "Computer Hardware/Micro ATX.md",
-    "الشبكات والانترنت/الدروس/الدرس 1.9 LANs و Ethernet.md",
+    "الدرس - طبيعة العلم.md",
+    "طبيعة العلم.md",
+    "Pasted image ٢٠٢٦١٢٠١١٧٢٦٣٥.png",
     "مقدمة في العلوم البيئية/الدروس/الدرس لماذا ندرس الـ Environmental Science؟.md",
+    "الدرس 5.5 Asynchronous Transfer Mode -> ATM.md",
+    "Computer Hardware/Micro ATX.md",
     "لغة Rust/التكرار باستخدام الـ Loops.md",
+    "الشبكات والانترنت/النصوص/5.5 Asynchronous Transfer Mode -> ATM.md",
+    "الشبكات والانترنت/الدروس/الدرس 1.9 LANs و Ethernet.md",
     "Computer Hardware/Advanced Technology Extended.md",
     "Computer Hardware/الـ Form Factors الخاصة بـ System Board.md",
     "مقدمة في العلوم البيئية/النصوص/لماذا ندرس الـ Environmental Science؟.md",
@@ -265,8 +282,6 @@
     "الشبكات والانترنت/النصوص/1.3 الحزم (Packets).md",
     "الشبكات والانترنت/الدروس/الدروس.md",
     "الشبكات والانترنت/الدروس/الدرس 1.5.1 Traffic Engineering.md",
-    "الشبكات والانترنت/الدروس/الدرس 1.5 Topology.md",
-    "الشبكات والانترنت/الدروس/الدرس 1.4 - إعادة توجيه مخططات البيانات (Datagram Forwarding).md",
     "مقدمة في العلوم البيئية/النصوص",
     "مقدمة في العلوم البيئية",
     "commit",
