@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Computer Hardware/07 - معمارية الناقل (Bus Architecture).md",
+                "file": "Computer Hardware/الدروس/الدرس 07 - معمارية الناقل (Bus Architecture).md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "07 - معمارية الناقل (Bus Architecture)"
+              "title": "الدرس 07 - معمارية الناقل (Bus Architecture)"
             }
           },
           {
@@ -108,7 +108,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "9b5c1aff8c144966",
@@ -212,7 +213,13 @@
   },
   "active": "8f4736eeceee9620",
   "lastOpenFiles": [
+    "Computer Hardware/الدروس/الدرس 07 - معمارية الناقل (Bus Architecture).md",
     "Computer Hardware/07 - معمارية الناقل (Bus Architecture).md",
+    "Computer Hardware/الدروس/الدرس.md",
+    "Computer Hardware/01 - التعرف على مكونات الـ Motherboards.md",
+    "Computer Hardware/الدروس",
+    "الشبكات والانترنت/النصوص/03 - ما هي الحزم (Packets).md",
+    "Computer Hardware/النصوص",
     "Computer Hardware/06 - مكونات لوحة النظام (System Board Components).md",
     "Computer Hardware/05 - ITX.md",
     "لغة Rust/19 - التكرار عبر عناصر مجموعة (Collection) باستخدام حلقة (Loop) for.md",
@@ -236,10 +243,6 @@
     "مقدمة في العلوم البيئية/النصوص/01 - ما هو Environmental Science؟.md",
     "لغة Rust/19 - التكرار عبر عناصر مجموعة (Collection) باستخدام حلقة (Loop) `for`.md",
     "لغة Rust/18 - تبسيط الحلقات الشرطية (Conditional Loops) باستخدام `while`.md",
-    "لغة Rust/17 - إزالة الغموض باستخدام تسميات الحلقات (Loop Labels).md",
-    "لغة Rust/16 - إرجاع القيم من الـ Loops.md",
-    "لغة Rust/15 - التكرار باستخدام الـ Loops.md",
-    "لغة Rust/14 - استخدام `if` في `let` Statement.md",
     "Pasted image ٢٠٢٦١٢٠١٢٢٢٠٤٣.png",
     "GIT",
     "Computer Hardware/النصوص",
@@ -253,8 +256,6 @@
     "Computer Hardware",
     "RES/2 IMG.png",
     "RES/3 IMG.png",
-    "الشبكات والانترنت/الدروس",
-    "الشبكات والانترنت/النصوص",
     "RES/1 IMG.png",
     "RES/image1.png",
     "image1.png.png"

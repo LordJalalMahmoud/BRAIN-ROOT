@@ -19,5 +19,5 @@
 
 ومع ذلك، قبل أن نتمكن من التحدث عن مكونات محددة، تحتاج إلى فهم المفاهيم التي يقوم عليها الاتصال التسلسلي (serial connectivity) والاتصال المتوازي (parallel connectivity)، وهما الفئتان الرئيسيتان لمعمارية الناقل (bus architecture).
 
-التالي : [[07 - معمارية الناقل (Bus Architecture)]]
+التالي : [[Computer Hardware/07 - معمارية الناقل (Bus Architecture)]]
 #computer_hardware 
